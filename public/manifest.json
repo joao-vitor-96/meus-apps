@@ -1,0 +1,25 @@
+{
+  "short_name": "Meus Apps",
+  "name": "Minhas Finanças & Meu Carro",
+  "description": "Controle financeiro e manutenções do carro",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0f1117",
+  "background_color": "#0f1117",
+  "orientation": "portrait",
+  "lang": "pt-BR"
+}
